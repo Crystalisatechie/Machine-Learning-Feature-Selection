@@ -43,52 +43,6 @@ The project compares Logistic Regression model performance using:
 
 The selected features, feature importance rankings, explained variance ratios, and model accuracies are displayed within the notebook.
 
-## 📁 Project Structure
-
-```
-DTS-310-Feature-Selection/
-│── DTS_310_Feature_Selection.ipynb
-│── diabetes.csv
-│── requirements.txt
-└── README.md
-```
-
-## 💻 Technologies Used
-
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Jupyter Notebook
-
-## 🚀 How to Run
-
-1. Clone this repository.
-
-```bash
-git clone https://github.com/Crystalisatechie/DTS-310-Feature-Selection.git
-```
-
-2. Navigate to the project directory.
-
-```bash
-cd DTS-310-Feature-Selection
-```
-
-3. Install the required packages.
-
-```bash
-pip install -r requirements.txt
-```
-
-4. Open the notebook.
-
-```bash
-jupyter notebook
-```
-
-5. Run all cells to reproduce the analysis.
-
 ## 📖 Learning Outcomes
 
 This project demonstrates how different feature selection techniques can improve model efficiency by identifying the most informative features while maintaining strong predictive performance.
@@ -98,7 +52,5 @@ This project demonstrates how different feature selection techniques can improve
 **Crystalbelle Pereeware Domike**
 
 Data Science Student, Miva Open University
-
-GitHub: https://github.com/Crystalisatechie
 
 LinkedIn: https://www.linkedin.com/in/pereeware-crystalbelle-domike-802391352
