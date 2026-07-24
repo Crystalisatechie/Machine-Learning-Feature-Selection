@@ -1,4 +1,4 @@
-# 🩺 DTS 310 – Feature Selection Techniques
+Feature Selection Techniques
 
 A machine learning project demonstrating and comparing different feature selection techniques using the **Pima Indians Diabetes Dataset**. This project was completed as part of the **DTS 310 – Machine Learning** laboratory practical at **Miva Open University**.
 
